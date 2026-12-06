@@ -6721,7 +6721,7 @@
   ],
   "update_policy": "Daily automated source checks; page checks the published feed every five minutes.",
   "last_check": {
-    "checked_at": "2026-12-05T21:56:32.349Z",
+    "checked_at": "2026-12-06T21:57:22.240Z",
     "result": "failed",
     "notes": "Source check failed; the last successful observation is retained."
   }
